@@ -1,4 +1,5 @@
 # OpenPuff Steganography Lab
+<img src="OpenPuff_Screenshot.jpg"/>
 
 ## Overview
 Practical demonstration of steganography using OpenPuff software to hide and recover secret messages within image files.
