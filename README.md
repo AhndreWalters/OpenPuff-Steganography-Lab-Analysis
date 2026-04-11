@@ -1,7 +1,7 @@
 # OpenPuff Steganography Lab
 
 ## Overview
-Data Security Concepts (CIT245) course assignment from T.A. Marryshow Community College. Practical demonstration of steganography using OpenPuff software to hide and recover secret messages within image files.
+Practical demonstration of steganography using OpenPuff software to hide and recover secret messages within image files.
 
 ## Lab Objectives
 - Hide secret message within an image file using OpenPuff
@@ -52,6 +52,4 @@ Demonstrates practical skills in:
 - **File Format**: JPEG with embedded data
 - **Analysis**: File properties, visual comparison
 
-## License
-
-<strong>[© 2026 Ahndre Walters](https://github.com/AhndreWalters/OpenPuff-Steganography-Lab-Analysis/blob/main/LICENSE) · OpenPuff Steganography Lab · TAMCC Data Security Concepts Course · College Course Assignment</strong>
+<strong>[© 2026 Ahndre Walters](https://github.com/AhndreWalters/OpenPuff-Steganography-Lab-Analysis/blob/main/LICENSE)</strong>
